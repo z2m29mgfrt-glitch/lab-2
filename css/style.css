@@ -1,0 +1,54 @@
+body {
+    background: #fff7ec;
+    font-family: LagunaC;
+}
+
+h1 {
+    font-size: 17px;
+    font-family: LagunaC;
+    color: #301c1b;    
+}
+
+h2 {
+    font-size: 15px;
+}
+
+li {
+    margin: 5px;
+    font-size: 15px;
+}
+
+ol, ul {
+    padding: 10px;
+    font-size: 15px;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.content-left {
+    padding: 20px;
+    border: 20px solid #b6cbe7;
+    width: 70%;
+    background: #f3cbf5;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.content-right {
+    padding: 20px;
+    border: 1px solid white;
+    width: 20%;
+    background: #b6cbe7;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.img {
+    width: 290px;
+    height: 850px;
+}
